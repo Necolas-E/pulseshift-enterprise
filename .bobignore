@@ -1,0 +1,10 @@
+.env
+.env.*
+secrets/
+*.key
+*.pem
+config/credentials.json
+__pycache__/
+.venv/
+*.db
+.pytest_cache/

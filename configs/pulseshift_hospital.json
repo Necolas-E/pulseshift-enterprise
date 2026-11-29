@@ -1,0 +1,51 @@
+{
+  "_comment": "PulseShift Enterprise — synthetic hospital network domain config. Zero real PII.",
+  "network": {
+    "hospitals": [
+      {
+        "id": "Hospital-Alpha",
+        "units": {
+          "ICU":       { "beds": 20, "ventilators": 10, "ecmo_units": 4 },
+          "step-down": { "beds": 30, "ventilators": 4,  "ecmo_units": 0 },
+          "general":   { "beds": 60, "ventilators": 2,  "ecmo_units": 0 }
+        },
+        "float_nurses_available": 12
+      },
+      {
+        "id": "Hospital-Beta",
+        "units": {
+          "ICU":       { "beds": 16, "ventilators": 8,  "ecmo_units": 2 },
+          "step-down": { "beds": 24, "ventilators": 3,  "ecmo_units": 0 },
+          "general":   { "beds": 48, "ventilators": 2,  "ecmo_units": 0 }
+        },
+        "float_nurses_available": 8
+      },
+      {
+        "id": "Hospital-Gamma",
+        "units": {
+          "ICU":       { "beds": 12, "ventilators": 6,  "ecmo_units": 2 },
+          "step-down": { "beds": 18, "ventilators": 2,  "ecmo_units": 0 },
+          "general":   { "beds": 36, "ventilators": 1,  "ecmo_units": 0 }
+        },
+        "float_nurses_available": 6
+      }
+    ]
+  },
+  "credential_tiers": {
+    "ICU": ["critical_care_rn", "icu_certified_rn"],
+    "step-down": ["critical_care_rn", "icu_certified_rn", "step_down_rn"],
+    "general": ["critical_care_rn", "icu_certified_rn", "step_down_rn", "general_rn"]
+  },
+  "sop_thresholds": {
+    "max_shift_hours": 12,
+    "icu_nurse_to_bed_ratio": 0.5,
+    "equipment_reserve_buffer_pct": 15,
+    "confidence_hitl_threshold": 0.55
+  },
+  "qubo_weights": {
+    "shift_cap_penalty": 0.20,
+    "credential_mismatch_penalty": 0.15,
+    "icu_ratio_penalty": 0.15,
+    "equipment_reserve_penalty": 0.10
+  }
+}
