@@ -1,7 +1,34 @@
-[tool.ruff]
-line-length = 100
-select = ["E", "W", "F", "I"]
-ignore = ["E501"]
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policyguard-edge"
+version = "0.1.0"
+description = "Deterministic PolicyGuard, Dual-Register Governance, and Thermodynamic Veto Engine with OpenAPI 3.0.3 adapter."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.7,<3.0",
+    "fastapi>=0.111,<1.0",
+    "uvicorn[standard]>=0.29",
+    "pyyaml>=6.0",
+    "eval-type-backport>=0.2; python_version < '3.10'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+policyguard-export-openapi = "policyguard_edge.api:export_openapi_cli"
+
+[tool.setuptools]
+packages = ["policyguard_edge"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

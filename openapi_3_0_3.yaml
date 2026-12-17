@@ -1,0 +1,313 @@
+openapi: 3.0.3
+info:
+  title: PolicyGuard Edge Governance API
+  description: Deterministic governance, Dual-Register bandwidth enforcement, and
+    Thermodynamic/Compute Veto checkpoint for IBM watsonx Orchestrate Custom Controls
+    and Tier 1 edge nodes.
+  version: 0.1.0
+paths:
+  /health:
+    get:
+      summary: Verify service readiness and audit ledger status.
+      operationId: check_health
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+  /evaluate-governance:
+    post:
+      summary: Run Axiomatic Subordination, Thermodynamic Veto, and Confidence Gates.
+      operationId: evaluate_governance
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PolicyEvaluationRequest'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GovernanceVerdict'
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /audit/verify:
+    get:
+      summary: Verify SHA-256 hash-chain integrity across all recorded audit events.
+      operationId: verify_audit_chain
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuditVerifyResponse'
+components:
+  schemas:
+    AuditVerifyResponse:
+      properties:
+        chain_valid:
+          type: boolean
+          title: Chain Valid
+        ledger_path:
+          type: string
+          title: Ledger Path
+      additionalProperties: false
+      type: object
+      required:
+      - chain_valid
+      - ledger_path
+      title: AuditVerifyResponse
+    DualRegisterBrief:
+      properties:
+        nodes:
+          items:
+            $ref: '#/components/schemas/DualRegisterNode'
+          type: array
+          title: Nodes
+      additionalProperties: false
+      type: object
+      required:
+      - nodes
+      title: DualRegisterBrief
+      description: Bandwidth-governed Dual-Register node bundle capped strictly at
+        B in {3, 5, 7}.
+    DualRegisterNode:
+      properties:
+        node_id:
+          type: string
+          minLength: 1
+          title: Node Id
+        listener_bridge:
+          type: string
+          minLength: 1
+          title: Listener Bridge
+        precision_anchor_uri:
+          type: string
+          pattern: ^urn:[a-z0-9][a-z0-9-]{0,31}:.+$
+          title: Precision Anchor Uri
+        applied_domain:
+          type: string
+          minLength: 1
+          title: Applied Domain
+        pause_ms:
+          type: integer
+          maximum: 2500.0
+          minimum: 600.0
+          title: Pause Ms
+          default: 1000
+      additionalProperties: false
+      type: object
+      required:
+      - node_id
+      - listener_bridge
+      - precision_anchor_uri
+      - applied_domain
+      title: DualRegisterNode
+      description: Single Dual-Register translation node pairing plain-language bridge
+        and URI anchor.
+    GovernanceVerdict:
+      properties:
+        request_id:
+          type: string
+          title: Request Id
+        decision:
+          type: string
+          enum:
+          - APPROVED
+          - PENDING_HUMAN_APPROVAL
+          - INSUFFICIENT_POLICY_DATA
+          - THERMODYNAMIC_VETO
+          - TIER0_FAILSAFE
+          title: Decision
+        approved:
+          type: boolean
+          title: Approved
+        requires_hitl:
+          type: boolean
+          title: Requires Hitl
+        tier0_failsafe_active:
+          type: boolean
+          title: Tier0 Failsafe Active
+        reasons:
+          items:
+            type: string
+          type: array
+          title: Reasons
+        brief:
+          allOf:
+          - $ref: '#/components/schemas/DualRegisterBrief'
+          nullable: true
+      additionalProperties: false
+      type: object
+      required:
+      - request_id
+      - decision
+      - approved
+      - requires_hitl
+      - tier0_failsafe_active
+      - reasons
+      title: GovernanceVerdict
+      description: Deterministic PolicyGuard decision envelope.
+    HTTPValidationError:
+      properties:
+        detail:
+          items:
+            $ref: '#/components/schemas/ValidationError'
+          type: array
+          title: Detail
+      type: object
+      title: HTTPValidationError
+    HealthResponse:
+      properties:
+        status:
+          type: string
+          title: Status
+        service:
+          type: string
+          title: Service
+        openapi_version:
+          type: string
+          title: Openapi Version
+        ledger_enabled:
+          type: boolean
+          title: Ledger Enabled
+      additionalProperties: false
+      type: object
+      required:
+      - status
+      - service
+      - openapi_version
+      - ledger_enabled
+      title: HealthResponse
+    PolicyEvaluationRequest:
+      properties:
+        request_id:
+          type: string
+          minLength: 1
+          title: Request Id
+        in_scope:
+          type: boolean
+          title: In Scope
+        cited_policy_ids:
+          items:
+            type: string
+          type: array
+          title: Cited Policy Ids
+        known_policy_ids:
+          items:
+            type: string
+          type: array
+          title: Known Policy Ids
+        hard_rule_violations:
+          items:
+            type: string
+          type: array
+          title: Hard Rule Violations
+        confidence:
+          type: number
+          title: Confidence
+        operator_reachable:
+          type: boolean
+          title: Operator Reachable
+          default: true
+        telemetry:
+          $ref: '#/components/schemas/ThermodynamicTelemetry'
+        brief:
+          allOf:
+          - $ref: '#/components/schemas/DualRegisterBrief'
+          nullable: true
+      additionalProperties: false
+      type: object
+      required:
+      - request_id
+      - in_scope
+      - confidence
+      - telemetry
+      title: PolicyEvaluationRequest
+      description: Strict input contract for PolicyGuard evaluation.
+    ThermodynamicTelemetry:
+      properties:
+        junction_temp_c:
+          type: number
+          title: Junction Temp C
+        ambient_temp_c:
+          type: number
+          title: Ambient Temp C
+        power_draw_w:
+          type: number
+          minimum: 0.0
+          title: Power Draw W
+        pcm_melt_fraction:
+          type: number
+          maximum: 1.0
+          minimum: 0.0
+          title: Pcm Melt Fraction
+        hours_below_pcm_freeze_last_24h:
+          type: number
+          maximum: 24.0
+          minimum: 0.0
+          title: Hours Below Pcm Freeze Last 24H
+        qpu_minutes_remaining:
+          title: Qpu Minutes Remaining
+          type: number
+          minimum: 0.0
+          nullable: true
+        reasoning_tokens_used:
+          type: integer
+          minimum: 0.0
+          title: Reasoning Tokens Used
+          default: 0
+        turn_count:
+          type: integer
+          minimum: 1.0
+          title: Turn Count
+          default: 1
+      additionalProperties: false
+      type: object
+      required:
+      - junction_temp_c
+      - ambient_temp_c
+      - power_draw_w
+      - pcm_melt_fraction
+      - hours_below_pcm_freeze_last_24h
+      title: ThermodynamicTelemetry
+      description: Physical enclosure, PCM reset, QPU reserve, and compute-budget
+        telemetry.
+    ValidationError:
+      properties:
+        loc:
+          items:
+            anyOf:
+            - type: string
+            - type: integer
+          type: array
+          title: Location
+        msg:
+          type: string
+          title: Message
+        type:
+          type: string
+          title: Error Type
+        input:
+          title: Input
+        ctx:
+          type: object
+          title: Context
+      type: object
+      required:
+      - loc
+      - msg
+      - type
+      title: ValidationError
+servers:
+- url: http://localhost:8000

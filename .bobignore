@@ -8,3 +8,10 @@ __pycache__/
 .venv/
 *.db
 .pytest_cache/
+
+# PolicyGuard Edge build & SQLite WAL artifacts
+*.egg-info/
+*.db-wal
+*.db-shm
+build/
+dist/
