@@ -1,0 +1,58 @@
+{
+  "manifest_version": "2.0.0",
+  "tier": "Tier-1-Local-Air-Gapped-Edge",
+  "power_envelope_w": {
+    "nominal_min": 15.0,
+    "continuous_max": 45.0
+  },
+  "enclosure_spec": {
+    "chassis": "6061-T6 milled aluminum (IP67 / NEMA 4X) with internal copper direct-die cold plate",
+    "pressure_equalization": "IP67 hydrophobic ePTFE breather vent",
+    "emi_attenuation_db": 80,
+    "emi_max_aperture_mm": 1.5,
+    "pcm_composite_mass_g": [695, 970],
+    "pcm_melt_band_c": [48.0, 55.0],
+    "r_theta_j_pcm_max_c_per_w": 0.67,
+    "pcm_freeze_reset_min_hours_24h": 2.0
+  },
+  "artifacts": [
+    {
+      "name": "LingSante-Pulse-1.0",
+      "license": "MIT",
+      "footprint_gb": 0.067,
+      "runtime": "CPU",
+      "channel_quarantine": "CHANNEL_A_FEATURE_ONLY",
+      "diagnostic_heads_included": false,
+      "input_contract": "128-Hz ECG/EEG/PPG waveforms + 7-day causal CGM histories -> [B, C*256] embeddings",
+      "sha256_checkpoint_hash": "[DATA MISSING: PIN_ON_LOCAL_DOWNLOAD]"
+    },
+    {
+      "name": "OmniEVIE-4B",
+      "license": "Apache-2.0",
+      "footprint_gb": 9.13,
+      "runtime": "Single CPU thread",
+      "channel_quarantine": "CHANNEL_A_CITATION_LOCKED_RAG",
+      "input_contract": "Pinpoint retrieval across up to 1M document sections, table cells, and video timestamps",
+      "sha256_checkpoint_hash": "[DATA MISSING: PIN_ON_LOCAL_DOWNLOAD]"
+    },
+    {
+      "name": "Inkling-2-Mini",
+      "license": "Apache-2.0",
+      "footprint_gb": 20.0,
+      "runtime": "Local MLX / Ollama (32 GB unified memory)",
+      "channel_quarantine": "CHANNEL_B_BOUNDED_SYNTHESIS",
+      "loop_caps": {
+        "max_turns": 3,
+        "max_reasoning_tokens": 2048
+      },
+      "sha256_checkpoint_hash": "[DATA MISSING: PIN_ON_LOCAL_DOWNLOAD]"
+    }
+  ],
+  "governance_runtime": {
+    "policy_engine": "policyguard_edge.guard.PolicyGuard",
+    "audit_ledger": "policyguard_edge.audit_ledger.HashChainedAuditLedger (SQLite WAL SHA-256)",
+    "hitl_floor": 0.55,
+    "auto_approve_threshold": 0.85,
+    "offline_fallback": "TIER0_FAILSAFE (shed LLM inference; retain deterministic sensor & threshold logging)"
+  }
+}

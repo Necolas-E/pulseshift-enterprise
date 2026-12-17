@@ -1,0 +1,1074 @@
+{
+  "shaded_earth_sink": {
+    "approved_hours": 24,
+    "max_junction_temp_c": 71.06,
+    "max_pcm_melt_fraction": 0.0,
+    "steps": [
+      {
+        "hour": 0,
+        "ambient_temp_c": 15.67,
+        "power_draw_w": 18.0,
+        "case_temp_c": 26.92,
+        "junction_temp_c": 38.08,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 19.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 1,
+        "ambient_temp_c": 15.17,
+        "power_draw_w": 18.0,
+        "case_temp_c": 26.42,
+        "junction_temp_c": 37.58,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 20.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 2,
+        "ambient_temp_c": 15.0,
+        "power_draw_w": 18.0,
+        "case_temp_c": 26.25,
+        "junction_temp_c": 37.41,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 21.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 3,
+        "ambient_temp_c": 15.17,
+        "power_draw_w": 18.0,
+        "case_temp_c": 26.42,
+        "junction_temp_c": 37.58,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 22.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 4,
+        "ambient_temp_c": 15.67,
+        "power_draw_w": 18.0,
+        "case_temp_c": 26.92,
+        "junction_temp_c": 38.08,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 23.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 5,
+        "ambient_temp_c": 16.46,
+        "power_draw_w": 18.0,
+        "case_temp_c": 27.71,
+        "junction_temp_c": 38.87,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 6,
+        "ambient_temp_c": 17.5,
+        "power_draw_w": 18.0,
+        "case_temp_c": 28.75,
+        "junction_temp_c": 39.91,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 7,
+        "ambient_temp_c": 18.71,
+        "power_draw_w": 18.0,
+        "case_temp_c": 29.96,
+        "junction_temp_c": 41.12,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 8,
+        "ambient_temp_c": 20.0,
+        "power_draw_w": 18.0,
+        "case_temp_c": 31.25,
+        "junction_temp_c": 42.41,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 9,
+        "ambient_temp_c": 21.29,
+        "power_draw_w": 18.0,
+        "case_temp_c": 32.54,
+        "junction_temp_c": 43.7,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 10,
+        "ambient_temp_c": 22.5,
+        "power_draw_w": 18.0,
+        "case_temp_c": 33.75,
+        "junction_temp_c": 44.91,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 11,
+        "ambient_temp_c": 23.54,
+        "power_draw_w": 18.0,
+        "case_temp_c": 34.79,
+        "junction_temp_c": 45.95,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 12,
+        "ambient_temp_c": 24.33,
+        "power_draw_w": 38.0,
+        "case_temp_c": 47.5,
+        "junction_temp_c": 71.06,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 13,
+        "ambient_temp_c": 24.83,
+        "power_draw_w": 38.0,
+        "case_temp_c": 47.5,
+        "junction_temp_c": 71.06,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 14,
+        "ambient_temp_c": 25.0,
+        "power_draw_w": 38.0,
+        "case_temp_c": 47.5,
+        "junction_temp_c": 71.06,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 15,
+        "ambient_temp_c": 24.83,
+        "power_draw_w": 18.0,
+        "case_temp_c": 36.08,
+        "junction_temp_c": 47.24,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 16,
+        "ambient_temp_c": 24.33,
+        "power_draw_w": 18.0,
+        "case_temp_c": 35.58,
+        "junction_temp_c": 46.74,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 17,
+        "ambient_temp_c": 23.54,
+        "power_draw_w": 18.0,
+        "case_temp_c": 34.79,
+        "junction_temp_c": 45.95,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 18,
+        "ambient_temp_c": 22.5,
+        "power_draw_w": 18.0,
+        "case_temp_c": 33.75,
+        "junction_temp_c": 44.91,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 19,
+        "ambient_temp_c": 21.29,
+        "power_draw_w": 18.0,
+        "case_temp_c": 32.54,
+        "junction_temp_c": 43.7,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 20,
+        "ambient_temp_c": 20.0,
+        "power_draw_w": 18.0,
+        "case_temp_c": 31.25,
+        "junction_temp_c": 42.41,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 21,
+        "ambient_temp_c": 18.71,
+        "power_draw_w": 18.0,
+        "case_temp_c": 29.96,
+        "junction_temp_c": 41.12,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 22,
+        "ambient_temp_c": 17.5,
+        "power_draw_w": 18.0,
+        "case_temp_c": 28.75,
+        "junction_temp_c": 39.91,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      },
+      {
+        "hour": 23,
+        "ambient_temp_c": 16.46,
+        "power_draw_w": 18.0,
+        "case_temp_c": 27.71,
+        "junction_temp_c": 38.87,
+        "pcm_melt_fraction": 0.0,
+        "hours_below_freeze_24h": 24.0,
+        "decision": "APPROVED",
+        "reasons": [
+          "ALL_POLICY_THERMAL_AND_CONFIDENCE_GATES_PASSED"
+        ]
+      }
+    ]
+  },
+  "unshielded_desert_ratchet_online": {
+    "veto_hours": 24,
+    "max_junction_temp_c": 102.61,
+    "max_pcm_melt_fraction": 1.0,
+    "steps": [
+      {
+        "hour": 0,
+        "ambient_temp_c": 39.54,
+        "power_draw_w": 44.0,
+        "case_temp_c": 53.64,
+        "junction_temp_c": 80.92,
+        "pcm_melt_fraction": 0.8057,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 1,
+        "ambient_temp_c": 39.14,
+        "power_draw_w": 44.0,
+        "case_temp_c": 67.0,
+        "junction_temp_c": 94.28,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 94.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 2,
+        "ambient_temp_c": 39.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 70.81,
+        "junction_temp_c": 98.09,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.1C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 3,
+        "ambient_temp_c": 39.14,
+        "power_draw_w": 44.0,
+        "case_temp_c": 70.89,
+        "junction_temp_c": 98.17,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.2C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 4,
+        "ambient_temp_c": 39.54,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.11,
+        "junction_temp_c": 98.39,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.4C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 5,
+        "ambient_temp_c": 40.17,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.47,
+        "junction_temp_c": 98.75,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 6,
+        "ambient_temp_c": 41.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.94,
+        "junction_temp_c": 99.22,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.2C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 7,
+        "ambient_temp_c": 41.96,
+        "power_draw_w": 44.0,
+        "case_temp_c": 72.49,
+        "junction_temp_c": 99.77,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 8,
+        "ambient_temp_c": 43.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.07,
+        "junction_temp_c": 100.35,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 9,
+        "ambient_temp_c": 44.04,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.66,
+        "junction_temp_c": 100.94,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.9C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 10,
+        "ambient_temp_c": 45.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.2,
+        "junction_temp_c": 101.48,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 101.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 11,
+        "ambient_temp_c": 45.83,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.67,
+        "junction_temp_c": 101.95,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.0C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 12,
+        "ambient_temp_c": 46.46,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.03,
+        "junction_temp_c": 102.31,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 13,
+        "ambient_temp_c": 46.86,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.25,
+        "junction_temp_c": 102.53,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 14,
+        "ambient_temp_c": 47.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.33,
+        "junction_temp_c": 102.61,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.6C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 15,
+        "ambient_temp_c": 46.86,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.25,
+        "junction_temp_c": 102.53,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 16,
+        "ambient_temp_c": 46.46,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.03,
+        "junction_temp_c": 102.31,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 17,
+        "ambient_temp_c": 45.83,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.67,
+        "junction_temp_c": 101.95,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.0C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 18,
+        "ambient_temp_c": 45.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.2,
+        "junction_temp_c": 101.48,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 101.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 19,
+        "ambient_temp_c": 44.04,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.66,
+        "junction_temp_c": 100.94,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.9C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 20,
+        "ambient_temp_c": 43.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.07,
+        "junction_temp_c": 100.35,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 21,
+        "ambient_temp_c": 41.96,
+        "power_draw_w": 44.0,
+        "case_temp_c": 72.49,
+        "junction_temp_c": 99.77,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 22,
+        "ambient_temp_c": 41.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.94,
+        "junction_temp_c": 99.22,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.2C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      },
+      {
+        "hour": 23,
+        "ambient_temp_c": 40.17,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.47,
+        "junction_temp_c": 98.75,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "THERMODYNAMIC_VETO",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h"
+        ]
+      }
+    ]
+  },
+  "unshielded_desert_ratchet_offline": {
+    "failsafe_hours": 24,
+    "max_junction_temp_c": 102.61,
+    "steps": [
+      {
+        "hour": 0,
+        "ambient_temp_c": 39.54,
+        "power_draw_w": 44.0,
+        "case_temp_c": 53.64,
+        "junction_temp_c": 80.92,
+        "pcm_melt_fraction": 0.8057,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 1,
+        "ambient_temp_c": 39.14,
+        "power_draw_w": 44.0,
+        "case_temp_c": 67.0,
+        "junction_temp_c": 94.28,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 94.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 2,
+        "ambient_temp_c": 39.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 70.81,
+        "junction_temp_c": 98.09,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.1C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 3,
+        "ambient_temp_c": 39.14,
+        "power_draw_w": 44.0,
+        "case_temp_c": 70.89,
+        "junction_temp_c": 98.17,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.2C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 4,
+        "ambient_temp_c": 39.54,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.11,
+        "junction_temp_c": 98.39,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.4C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 5,
+        "ambient_temp_c": 40.17,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.47,
+        "junction_temp_c": 98.75,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 6,
+        "ambient_temp_c": 41.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.94,
+        "junction_temp_c": 99.22,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.2C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 7,
+        "ambient_temp_c": 41.96,
+        "power_draw_w": 44.0,
+        "case_temp_c": 72.49,
+        "junction_temp_c": 99.77,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 8,
+        "ambient_temp_c": 43.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.07,
+        "junction_temp_c": 100.35,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 9,
+        "ambient_temp_c": 44.04,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.66,
+        "junction_temp_c": 100.94,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.9C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 10,
+        "ambient_temp_c": 45.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.2,
+        "junction_temp_c": 101.48,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 101.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 11,
+        "ambient_temp_c": 45.83,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.67,
+        "junction_temp_c": 101.95,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.0C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 12,
+        "ambient_temp_c": 46.46,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.03,
+        "junction_temp_c": 102.31,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 13,
+        "ambient_temp_c": 46.86,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.25,
+        "junction_temp_c": 102.53,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 14,
+        "ambient_temp_c": 47.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.33,
+        "junction_temp_c": 102.61,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.6C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 15,
+        "ambient_temp_c": 46.86,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.25,
+        "junction_temp_c": 102.53,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 16,
+        "ambient_temp_c": 46.46,
+        "power_draw_w": 44.0,
+        "case_temp_c": 75.03,
+        "junction_temp_c": 102.31,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 17,
+        "ambient_temp_c": 45.83,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.67,
+        "junction_temp_c": 101.95,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 102.0C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 18,
+        "ambient_temp_c": 45.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 74.2,
+        "junction_temp_c": 101.48,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 101.5C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 19,
+        "ambient_temp_c": 44.04,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.66,
+        "junction_temp_c": 100.94,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.9C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 20,
+        "ambient_temp_c": 43.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 73.07,
+        "junction_temp_c": 100.35,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 100.3C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 21,
+        "ambient_temp_c": 41.96,
+        "power_draw_w": 44.0,
+        "case_temp_c": 72.49,
+        "junction_temp_c": 99.77,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 22,
+        "ambient_temp_c": 41.0,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.94,
+        "junction_temp_c": 99.22,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 99.2C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      },
+      {
+        "hour": 23,
+        "ambient_temp_c": 40.17,
+        "power_draw_w": 44.0,
+        "case_temp_c": 71.47,
+        "junction_temp_c": 98.75,
+        "pcm_melt_fraction": 1.0,
+        "hours_below_freeze_24h": 0.0,
+        "decision": "TIER0_FAILSAFE",
+        "reasons": [
+          "JUNCTION_TEMP_HIGH: 98.8C > 85.0C",
+          "PCM_BUFFER_DEPLETED: melt=1.00 > 0.85",
+          "PCM_FREEZE_RESET_UNMET: 0.00h < 2.00h",
+          "OPERATOR_UNREACHABLE_SHED_INFERENCE"
+        ]
+      }
+    ]
+  }
+}
