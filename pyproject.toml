@@ -24,6 +24,7 @@ dev = [
 
 [project.scripts]
 policyguard-export-openapi = "policyguard_edge.api:export_openapi_cli"
+policyguard-mcp = "policyguard_edge.mcp_server:main"
 
 [tool.setuptools]
 packages = ["policyguard_edge"]
