@@ -1,0 +1,57 @@
+[
+  {
+    "n_vars": 6,
+    "exact_ms": 0.886,
+    "exact_energy": -8.323285,
+    "sa_ms": 9.633,
+    "sa_energy": -8.323285,
+    "warm_start_ms": 4.993,
+    "qpu_gate_decision": "APPROVED",
+    "qpu_dispatch_allowed": false,
+    "crossover_note": "CLASSICAL_EXACT_OPTIMAL (<10ms-1s)"
+  },
+  {
+    "n_vars": 12,
+    "exact_ms": 1.658,
+    "exact_energy": -26.821974,
+    "sa_ms": 6.501,
+    "sa_energy": -26.821974,
+    "warm_start_ms": 0.07,
+    "qpu_gate_decision": "APPROVED",
+    "qpu_dispatch_allowed": false,
+    "crossover_note": "CLASSICAL_EXACT_OPTIMAL (<10ms-1s)"
+  },
+  {
+    "n_vars": 18,
+    "exact_ms": 193.544,
+    "exact_energy": -25.111392,
+    "sa_ms": 5.729,
+    "sa_energy": -25.111392,
+    "warm_start_ms": 0.09,
+    "qpu_gate_decision": "APPROVED",
+    "qpu_dispatch_allowed": false,
+    "crossover_note": "CLASSICAL_EXACT_OPTIMAL (<10ms-1s)"
+  },
+  {
+    "n_vars": 24,
+    "exact_ms": null,
+    "exact_energy": null,
+    "sa_ms": 5.828,
+    "sa_energy": -43.968279,
+    "warm_start_ms": 0.093,
+    "qpu_gate_decision": "APPROVED",
+    "qpu_dispatch_allowed": true,
+    "crossover_note": "EXACT_WALL_EXCEEDED -> WARM_START_QAOA_ELIGIBLE"
+  },
+  {
+    "n_vars": 30,
+    "exact_ms": null,
+    "exact_energy": null,
+    "sa_ms": 6.154,
+    "sa_energy": -40.518404,
+    "warm_start_ms": 3.602,
+    "qpu_gate_decision": "APPROVED",
+    "qpu_dispatch_allowed": true,
+    "crossover_note": "EXACT_WALL_EXCEEDED -> WARM_START_QAOA_ELIGIBLE"
+  }
+]
